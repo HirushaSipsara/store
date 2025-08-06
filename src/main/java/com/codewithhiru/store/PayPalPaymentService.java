@@ -1,5 +1,8 @@
 package com.codewithhiru.store;
 
+import org.springframework.stereotype.Component;
+
+//@Component("paypal")
 public class PayPalPaymentService implements PaymentService{
 
     @Override
