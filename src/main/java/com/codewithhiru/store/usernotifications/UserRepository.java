@@ -1,0 +1,6 @@
+package com.codewithhiru.store.usernotifications;
+
+public interface UserRepository {
+    void save(User user);
+    User findByEmail(String email);
+}
