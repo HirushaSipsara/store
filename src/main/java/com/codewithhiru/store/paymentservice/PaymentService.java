@@ -1,4 +1,4 @@
-package com.codewithhiru.store;
+package com.codewithhiru.store.paymentservice;
 
 
 public interface PaymentService {

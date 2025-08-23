@@ -1,8 +1,6 @@
-package com.codewithhiru.store;
+package com.codewithhiru.store.paymentservice;
 
 import org.springframework.beans.factory.annotation.Value;
-import org.springframework.context.annotation.Primary;
-import org.springframework.stereotype.Component;
 
 import java.util.List;
 

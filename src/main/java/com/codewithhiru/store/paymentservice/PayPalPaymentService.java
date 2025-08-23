@@ -1,6 +1,4 @@
-package com.codewithhiru.store;
-
-import org.springframework.stereotype.Component;
+package com.codewithhiru.store.paymentservice;
 
 //@Component("paypal")
 public class PayPalPaymentService implements PaymentService{

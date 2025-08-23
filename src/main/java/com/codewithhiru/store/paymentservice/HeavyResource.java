@@ -1,4 +1,4 @@
-package com.codewithhiru.store;
+package com.codewithhiru.store.paymentservice;
 
 import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Component;
